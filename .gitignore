@@ -1,0 +1,8 @@
+# Секрети: ніколи не комітити
+service-account.json
+credentials.json
+token*.json
+.env
+
+__pycache__/
+.claude/
